@@ -40,7 +40,7 @@ const Resume = () => {
 
           
           <a
-            href="/LongSokuntheary_CV.pdf"
+            href="/CopyofLongSokunthearyCV(1).pdf"
             download
             className="
               bg-blue-600
@@ -60,7 +60,7 @@ const Resume = () => {
 
           {/* Cover Letter Download */}
           <a
-            href="/LongSokuntheary_Cover_Letter.pdf"
+            href="/CoverLetter.pdf"
             download
             className="
               bg-blue-100

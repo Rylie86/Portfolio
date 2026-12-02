@@ -14,15 +14,12 @@ const Home = () => {
             {/* Left */}
             <div className='text-left order-2 lg:order-1 text-white'>
               <h1 className='lg:text-6xl text-4xl font-bold font-serif leading-tight'>
-                Frontend <br />
+                Web<br />
                 <span className='text-blue-500'>Developer</span> Intern
               </h1>
 
               <p className='text-lg text-slate-300 mt-6 leading-8'>
-                Motivated Frontend Developer with a strong foundation in HTML,
-                CSS, JavaScript, React, and Tailwind CSS, eager to contribute,
-                learn from experienced developers, and gain real-world
-                experience through an internship.
+                Motivated Web Developer with a strong foundation in frontend and backend technologies, including HTML, CSS, JavaScript, React, Tailwind CSS, PHP and Laravel. Eager to build functional, user-friendly web applications, contribute to development teams, and gain real-world experience through an internship.
               </p>
 
               <div className='mt-10 flex flex-col sm:flex-row gap-4'>
@@ -71,63 +68,81 @@ const Home = () => {
           <div className='max-w-4xl mx-auto text-center'>
             <h1 className='text-5xl font-bold text-blue-500 mb-8'>About Me</h1>
 
-            <p className='text-slate-300 text-lg leading-8 mb-10'>
-              Hi, I'm{" "}
-              <span className='text-white font-semibold'>Long Sokuntheary</span>
-              , a second-year Information Technology student and an aspiring
-              Frontend Developer. I enjoy building modern websites that combine
-              beautiful designs with smooth user experiences.
-            </p>
+            
+<p className='text-slate-300 text-lg leading-8 mb-10'>
+  Hi, I'm
+  <span className='text-white font-semibold'> Long Sokuntheary</span>
+  , a third-year Computer Science student and an aspiring
+  Web Developer. I enjoy building modern, responsive, and
+  user-friendly web applications using HTML, CSS, JavaScript,
+  React, Tailwind CSS, PHP, and Laravel.
+</p>
 
-            <p className='text-slate-300 text-lg leading-8 mb-12'>
-              I spend my time learning new technologies, creating personal
-              projects, and improving my skills in{" "}
-              <span className='text-blue-400 font-semibold'>
-                React.js, JavaScript, Tailwind CSS, HTML, and CSS
-              </span>
-              . I believe every project is an opportunity to learn, improve, and
-              create something meaningful.
-            </p>
 
-            <div className='grid md:grid-cols-3 gap-6'>
-              <div className='bg-slate-900 border border-slate-800 rounded-2xl p-6 hover:border-blue-500 transition duration-300'>
-                <h2 className='text-blue-400 text-2xl font-bold mb-3'>
-                  💻 Frontend
-                </h2>
-                <p className='text-slate-400'>
-                  Creating responsive and interactive websites with modern
-                  frontend technologies.
-                </p>
-              </div>
+            
+<p className='text-slate-300 text-lg leading-8 mb-12'>
+  I spend my time learning new technologies, building personal
+  projects, and improving my skills in{" "}
+  <span className='text-blue-400 font-semibold'>
+    React.js, JavaScript, Tailwind CSS, HTML, CSS, PHP, Laravel,
+    and MySQL
+  </span>
+  . I believe every project is an opportunity to learn, grow,
+  and create something meaningful.
+</p>
 
-              <div className='bg-slate-900 border border-slate-800 rounded-2xl p-6 hover:border-blue-500 transition duration-300'>
-                <h2 className='text-blue-400 text-2xl font-bold mb-3'>
-                  🚀 Learning
-                </h2>
-                <p className='text-slate-400'>
-                  Always improving my coding skills by building projects and
-                  exploring new technologies.
-                </p>
-              </div>
 
-              <div className='bg-slate-900 border border-slate-800 rounded-2xl p-6 hover:border-blue-500 transition duration-300'>
-                <h2 className='text-blue-400 text-2xl font-bold mb-3'>
-                  🎯 Goal
-                </h2>
-                <p className='text-slate-400'>
-                  Becoming a professional developer and creating useful digital
-                  experiences.
-                </p>
-              </div>
-            </div>
+           
+<div className='grid md:grid-cols-3 gap-6'>
+
+  {/* Frontend */}
+  <div className='bg-slate-900 border border-slate-800 rounded-2xl p-6 hover:border-blue-500 transition duration-300'>
+    <h2 className='text-blue-400 text-2xl font-bold mb-3'>
+      💻 Frontend
+    </h2>
+    <p className='text-slate-400'>
+      Building modern, responsive, and interactive websites
+      using HTML, CSS, JavaScript, React.js, and Tailwind CSS.
+    </p>
+  </div>
+
+  {/* Backend */}
+  <div className='bg-slate-900 border border-slate-800 rounded-2xl p-6 hover:border-blue-500 transition duration-300'>
+    <h2 className='text-blue-400 text-2xl font-bold mb-3'>
+      ⚙️ Backend
+    </h2>
+    <p className='text-slate-400'>
+      Learning backend development with PHP and Laravel,
+      creating REST APIs, and working with databases
+      such as MySQL and PostgreSQL.
+    </p>
+  </div>
+
+  {/* Goal */}
+  <div className='bg-slate-900 border border-slate-800 rounded-2xl p-6 hover:border-blue-500 transition duration-300'>
+    <h2 className='text-blue-400 text-2xl font-bold mb-3'>
+      🎯 Career Goal
+    </h2>
+    <p className='text-slate-400'>
+      Growing as a professional Web Developer, gaining
+      real-world experience, and building useful digital
+      solutions that make a difference.
+    </p>
+  </div>
+
+</div>
+
 
             {/* Bottom Message */}
             <div className='mt-12 bg-gradient-to-r from-blue-950 to-slate-900 border border-blue-500/30 rounded-2xl p-8'>
-              <p className='text-slate-200 text-lg'>
-                I am currently looking for a Frontend Developer internship where
-                I can contribute to real projects, collaborate with developers,
-                and continue growing my skills in web development.
-              </p>
+              
+<p className='text-slate-200 text-lg'>
+  I am currently looking for a Web Developer internship where
+  I can contribute to real-world projects, collaborate with
+  experienced developers, and continue developing my skills
+  in frontend and backend web development.
+</p>
+
             </div>
           </div>
         </div>
